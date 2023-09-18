@@ -1,6 +1,3 @@
-# Week 3 - LINQ and List Collection
-
-# Week 3 Part 1 - Introduction to LINQ
 ## Agenda
 - Overview
 - Architecture
